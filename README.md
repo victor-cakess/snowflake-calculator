@@ -269,7 +269,7 @@ Where $\lceil \cdot \rceil_{\text{pow2}}$ denotes rounding up to the nearest val
 
 ### 6.5 Cost at optimal size
 
-Once $N^*$ is determined, the cost per query execution is:
+Once $N^*$ is determined, the cost per query execution (considering regime 1) is:
 
 $$C(N^{\ast}) = \frac{T_1 \cdot r}{3600} \left[N^{\ast}(1 - P) + P\right]$$
 
