@@ -1,5 +1,7 @@
 # Amdahl's Law applied to snowflake warehouse cost optimization
 
+### Interactive page: https://victor-cakess.github.io/snowflake-calculator/
+
 ## 1. Motivation
 
 When running analytical workloads on Snowflake, one of the most consequential decisions is choosing the right virtual warehouse size. Larger warehouses provide more compute nodes and therefore more parallelism, but they also consume more credits per second. At first I knew that doubling the size of the warehouse didn't neccessarily halved the duration, but I didn't know by how much the duration actually decreased, until now. So to answer the question:
